@@ -1,0 +1,10 @@
+# Never commit this
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Pi specific
+*.service.bak

@@ -1,0 +1,16 @@
+[Unit]
+Description=Laundry Rain Reminder Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/home/pi/rain_bot
+ExecStart=/usr/bin/python3 bot.py
+Restart=always
+RestartSec=10
+EnvironmentFile=/home/pi/rain_bot/.env
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
